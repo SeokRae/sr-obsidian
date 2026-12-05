@@ -16,7 +16,7 @@ allowed-tools: Read, Write, Bash, Grep, Glob
 
 - Step 5의 모든 파일(hub·WBS·summary·steps·comms)은 **단일 응답에서 병렬 Write** — 파일 간 의존 없음, 순차 금지
 - 다른 ISS를 링크하거나 `related-iss`를 추가할 때는 대상 허브 파일 1개만 읽어 실제 파일명(basename)을 확인하고, 파일명을 확인했으며 대화 맥락이 충분하면 질문 없이 진행 (아래 "다른 ISS 링크")
-- outbound comms의 `/humanize` 검토는 전체 파일 Write 완료 후 별도 호출 (논블로킹)
+- outbound comms 검토는 별도 호출이 아니다. 초안을 쓸 때 [comm-review.md](references/comm-review.md)를 적용하고, 검토한 문안을 병렬 Write에 싣는다
 
 ## 생성 구조
 
@@ -83,7 +83,7 @@ steps 미지정이면 이슈 내용 기반 자동 추론 (유형별 기본 steps
 - `end-date`는 체크리스트 전부 `- [x]`일 때만 입력, 미래 step은 `start-date` 비움
 - WBS 링크(`[[ISS-{NNN} WBS]]`)는 WBS 파일이 있을 때만 겁니다. 없는 노트에 선행 링크를 걸지 않아요 (#8607 D6, templates.md "링크 플레이스홀더")
 - summary는 생성 시 `## 배경`만 step-01 기준 seed, 나머지는 placeholder
-- outbound comm에 영문 메시지 포함 시 저장 전 `/humanize` 검토 필수 (inbound는 원문 보존)
+- 아직 보내지 않은 outbound comm의 영문, 국문 메시지는 저장 전 [comm-review.md](references/comm-review.md)로 검토 필수. inbound와 이미 발송한 글은 원문 보존이고, `## 번역과 요약`은 검토가 끝난 문안으로 쓴다
 
 ### Step 6. Ingest Log
 

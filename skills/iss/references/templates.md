@@ -331,12 +331,12 @@ summary: {한 줄 요약}
 ## 관련 메모
 ```
 
-> **outbound 영문 메시지 humanize 검토 (필수)**
-> outbound comm 에 영문 메시지가 포함되면 파일 저장 전 `/humanize` 스킬로 검토한다.
-> 1. 영문 초안 작성 완료
-> 2. `/humanize` 호출 → 윤문 결과 확인 (AI 패턴, 수동태, em dash 제거)
-> 3. 수정 반영 후 파일 저장
-> inbound 수신 메시지는 검토 불필요 (원문 보존 원칙).
+> **outbound 메시지 검토 (필수)**
+> 아직 보내지 않은 outbound comm의 영문, 국문 메시지는 파일 저장 전 [comm-review.md](comm-review.md)로 검토한다.
+> 1. 초안 작성 완료
+> 2. comm-review.md 절차로 검토 (사실 점검, 언어별 문체 점검) → 고친 곳과 뺀 문장을 대화에 보고
+> 3. 검토한 문안으로 `## 원문`을 쓰고, `## 번역과 요약`은 그 문안 기준으로 쓴다
+> inbound 수신 메시지와 이미 발송한 글은 검토하지 않는다 (원문 보존 원칙).
 
 **규칙**:
 - 생성 시 step-01은 `start-date: {today}`(생성일), `status: in-progress`로 씁니다. 발생 시점에 첫 step이 이미 착수된 것으로 봐요. 나머지 step은 `start-date`를 비우고 `status: ready`입니다 (#8609)
