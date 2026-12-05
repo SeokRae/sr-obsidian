@@ -47,7 +47,7 @@ diagrams/{보고서}-delivery.html ← 전달본 (보고·킥오프 등)
 | wiki | `sr-obsidian:wiki` | LLM Wiki 용어 페이지 생성 — scan / create / query / index 모드 |
 | radar | `sr-obsidian:radar` | 외부 웹 동향 수집 → 위키 누적 (날짜 로그 + wiki-term 노트) — 스케줄러 자동 실행 |
 | scaffold | `sr-obsidian:scaffold` | 제텔카스텐 프로젝트 뼈대 생성 — book / area / vault 모드 |
-| iss | `sr-obsidian:iss` | ISS 인시던트/이슈 전체 구조 생성 (hub + WBS + steps/ + comms/) |
+| iss | `sr-obsidian:iss` | ISS 인시던트/이슈 전체 구조 생성 (hub + WBS + steps/ + comms/). 보내기 전 outbound comm은 외부 플러그인 없이 영문, 국문 문안 검토를 거친다 |
 | hub | `sr-obsidian:hub` | 허브 노트 링크·KPI·ISS 참조 관리 |
 | wbs | `sr-obsidian:wbs` | WBS Phase 구성·진행 현황 관리 |
 | history | `sr-obsidian:history` | ADR 생성·의사결정 로그·회의록 기록 |
@@ -116,7 +116,7 @@ Claude Code 재시작 후 확인:
 ```bash
 claude plugins list
 #   ❯ sr-obsidian@sr-obsidian
-#     Version: 0.23.0
+#     Version: 0.24.0
 #     Scope: user
 #     Status: ✔ enabled
 ```
