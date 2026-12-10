@@ -47,7 +47,7 @@ diagrams/{report}-delivery.html  ← delivery version (for stakeholders)
 | wiki | `sr-obsidian:wiki` | LLM Wiki term page creation — scan / create / query / index modes |
 | radar | `sr-obsidian:radar` | External web trend collection → wiki accumulation (dated log + wiki-term notes) — scheduler-ready |
 | scaffold | `sr-obsidian:scaffold` | Zettelkasten project scaffold — book study, knowledge area, or vault bootstrap |
-| iss | `sr-obsidian:iss` | Create full ISS incident/issue structure (hub + WBS + steps/ + comms/). Unsent outbound comms get a built-in wording review (English or Korean), no external plugin |
+| iss | `sr-obsidian:iss` | Create full ISS incident/issue structure (hub + WBS + steps/ + comms/). Unsent outbound comms get a built-in wording review (English or Korean), no external plugin. Slack drafts also get a blank-line-after-bullets check |
 | hub | `sr-obsidian:hub` | Manage hub note links, KPIs, ISS references |
 | wbs | `sr-obsidian:wbs` | WBS phase setup and progress tracking |
 | history | `sr-obsidian:history` | ADR creation, decision log, meeting notes |
@@ -116,7 +116,7 @@ Restart Claude Code, then verify:
 ```bash
 claude plugins list
 #   ❯ sr-obsidian@sr-obsidian
-#     Version: 0.24.0
+#     Version: 0.25.0
 #     Scope: user
 #     Status: ✔ enabled
 ```
