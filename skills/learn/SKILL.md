@@ -6,6 +6,7 @@ description: >
   Do NOT use for 이미 있는 MD 문서의 HTML 변환 → sr-obsidian:visualize.
   Do NOT use for 용어 하나의 정의 페이지 → sr-obsidian:wiki.
   Do NOT use for 출처 조사 없이 그림만 → flowcast:flowcast.
+  Do NOT use for React SPA 화면 와이어프레임·사이트맵·페이지 구성도 → sr-obsidian:wireframe (learn은 코드 내부 동작 흐름 학습, wireframe은 as-is 화면 레이아웃 추출).
   Keywords: 동작 방식, 내부 동작, 동작 원리, 호출 흐름, 소스 대조, 흐름 문서, 시나리오, learn, how it works
 allowed-tools: Read, Glob, Grep, Write, Edit, Bash, Skill, WebFetch, Agent, SendMessage
 ---
