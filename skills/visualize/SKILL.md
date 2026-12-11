@@ -5,6 +5,7 @@ description: >
   Do NOT use for .canvas 맵·마인드맵 → sr-obsidian:canvas.
   Do NOT use for .base 데이터 대시보드 → sr-obsidian:obsidian-bases.
   Do NOT use for 개념·코드의 내부 동작을 1차 출처 대조해 흐름 문서·flowcast 그림으로 학습 → sr-obsidian:learn (visualize는 기존 MD 문서의 HTML 변환, learn은 출처 조사 후 동작 흐름 시각화).
+  Do NOT use for React SPA 코드의 as-is 화면 와이어프레임·사이트맵 → sr-obsidian:wireframe (visualize는 기존 MD 문서의 HTML 변환, wireframe은 코드에서 화면 레이아웃 추출).
   Keywords: visualize, html, diagram, 시각화, 슬라이드, 보고서 HTML, 다이어그램
 allowed-tools: Read, Write, Bash, Edit
 ---
