@@ -116,7 +116,7 @@ Restart Claude Code, then verify:
 ```bash
 claude plugins list
 #   ❯ sr-obsidian@sr-obsidian
-#     Version: 0.25.0
+#     Version: 0.25.2
 #     Scope: user
 #     Status: ✔ enabled
 ```
