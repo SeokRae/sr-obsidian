@@ -116,7 +116,7 @@ Claude Code 재시작 후 확인:
 ```bash
 claude plugins list
 #   ❯ sr-obsidian@sr-obsidian
-#     Version: 0.25.2
+#     Version: 0.26.0
 #     Scope: user
 #     Status: ✔ enabled
 ```
