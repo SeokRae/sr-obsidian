@@ -33,7 +33,7 @@ allowed-tools: Read, Write, Bash, Grep, Glob
 
 > **comms/ 경계 규칙**: 파트너·외부 질의 원문은 반드시 ISS/comms/ 에서 관리.
 > FT comms/는 FT 내부 커뮤니케이션 전용 — ISS에서 파생된 외부 질의는 FT comms/ 금지.
-> FT timeline에서 참조 시 ISS 경유 링크: `[[ISS-{NNN} {title}|ISS-{NNN}]] → [[질의 파일|요약]]`
+> FT timeline에서 참조 시 ISS 경유 링크: `[[ISS-{NNN} {title}|ISS-{NNN}]] → [[10-projects/ISS-{NNN}-{slug}/comms/{comm 파일명}|요약]]`
 
 ## 실행 절차
 
@@ -83,6 +83,7 @@ steps 미지정이면 이슈 내용 기반 자동 추론 (유형별 기본 steps
 - `end-date`는 체크리스트 전부 `- [x]`일 때만 입력, 미래 step은 `start-date` 비움
 - 영향 건수를 적을 때는 허브에 `## 영향 건수` 표를 두고, 건수가 없으면 절을 생략합니다. 모르는 칸은 `확인 필요`로 적어요 (templates.md "영향 건수 절")
 - WBS 링크(`[[ISS-{NNN} WBS]]`)는 WBS 파일이 있을 때만 겁니다. 없는 노트에 선행 링크를 걸지 않아요 (#8607 D6, templates.md "링크 플레이스홀더")
+- step, comms를 거는 링크는 ISS 폴더부터 쓰는 경로형입니다. 상대형과 파일명만 쓴 링크는 쓰지 않아요 (templates.md "step, comms 링크는 경로형")
 - summary는 생성 시 `## 배경`만 step-01 기준 seed, 나머지는 placeholder
 - 아직 보내지 않은 outbound comm의 영문, 국문 메시지는 저장 전 [comm-review.md](references/comm-review.md)로 검토 필수. inbound와 이미 발송한 글은 원문 보존이고, `## 번역과 요약`은 검토가 끝난 문안으로 쓴다. 슬랙으로 보낼 초안은 `internal` comm이어도 같은 문서의 슬랙 서식 점검(글머리표 줄 다음의 글머리표가 아닌 줄 앞에 빈 줄)을 한다
 
