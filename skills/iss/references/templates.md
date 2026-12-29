@@ -5,6 +5,16 @@
 
 > **구조 정본은 vault 템플릿이다.** 절 순서와 이름은 vault `_templates/`의 `tpl-issue`, `tpl-incident-step`, `tpl-incident-comm`, `tpl-summary`를 따른다. vault 템플릿이 바뀌면 이 파일도 같이 맞춘다 (knowledge-labs #9122, vault `_templates/CLAUDE.md`의 "템플릿이 구조의 정본").
 
+### step, comms 링크는 경로형
+
+step, comms 파일을 거는 링크는 ISS 폴더부터 씁니다. 표 셀 안이면 파이프를 `\|`로 이스케이프해요.
+
+- step: `[[10-projects/ISS-{NNN}-{slug}/steps/step-{NN}-{step-slug}|step-{NN}]]`
+- comms: `[[10-projects/ISS-{NNN}-{slug}/comms/{comm 파일명}|{요약}]]`
+- 아카이브된 ISS의 파일은 `10-projects/` 자리에 `40-archives/`를 씁니다.
+
+`steps/`, `comms/`로 시작하는 상대형과 파일명만 쓴 링크는 쓰지 않습니다. 같은 파일명이 다른 ISS에 있으면 그 ISS의 파일로 연결돼요. 규칙 정본은 vault `10-projects/CLAUDE.md`의 "ISS 안의 링크는 경로형"입니다.
+
 ### 링크 플레이스홀더 (#8607 D6)
 
 존재하지 않는 노트에 `[[ ]]`를 미리 걸지 않습니다. 그래서 WBS 링크는 파일이 있을 때만 씁니다.
@@ -156,7 +166,7 @@ dv.table(
 ## 관련 메모
 
 {wbs-link}
-- [[steps/step-01-...]]
+- [[10-projects/ISS-{NNN}-{slug}/steps/step-01-{step-slug}|step-01]]
 ````
 
 ### 영향 건수 절 (`{impact-count-section}`)
@@ -336,7 +346,7 @@ summary: {한 줄 요약}
 
 ## 배경
 
-{이 대화가 오간 이유를 한두 줄로. 앞뒤로 이어지는 comm이 있으면 링크}
+{이 대화가 오간 이유를 한두 줄로. 앞뒤로 이어지는 comm이 있으면 경로형으로 링크}
 
 ## 원문
 
